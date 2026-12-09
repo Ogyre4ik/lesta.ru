@@ -1,0 +1,77 @@
+ReferTrackerCallbacks.callbackTrackerConfig({
+    "campaigns": {
+        "runet_mt_ptl": "vnwtd159",
+        "runet_mk_frm": "xvdbl44y",
+        "runet_all_identity": "uc74h6s9",
+        "runet_all_globalmap": "22y4g6qx",
+        "runet_all_wiki": "u3dm0951",
+        "runet_mk_ptl": "zzfwhma3",
+        "runet_all_pss": "d99v4ooe",
+        "runet_all_wgnp": "uc74h6s9",
+        "runet_all_personal": "uc74h6s9",
+        "runet_mt_frm": "5epcc9q1",
+        "runet_all_papidev": "d1q0841h",
+        "runet_mt_cc": "6ropl882",
+        "runet_mk_wsclans": "6ropl882"
+    },
+    "selectors": {
+        "wgnp_all_*": [{
+            "place": "cmenu",
+            "method": "replace",
+            "selector": ".js-cm-reg-link"
+        }, {
+            "place": "cta",
+            "method": "replace",
+            "selector": "#home-button > a[href*=\"/registration\"]"
+        }],
+        "personal_all_*": [{
+            "place": "cmenu",
+            "method": "replace",
+            "selector": ".js-cm-reg-link"
+        }, {
+            "place": "cta",
+            "method": "replace",
+            "selector": "#home-button > a[href*=\"/registration\"]"
+        }],
+        "*_*_*": [{
+            "place": "cmenu",
+            "method": "replace",
+            "selector": ".js-cm-reg-link"
+        }],
+        "papidev_all_*": [{
+            "place": "cmenu",
+            "method": "replace",
+            "selector": "a[data-cm-event='registration']"
+        }, {
+            "place": "cta",
+            "method": "replace",
+            "selector": ".js-dr-registration-btn"
+        }],
+        "identity_all_*": [{
+            "place": "cta",
+            "method": "replace",
+            "selector": ".login-info_link[href*=\"/registration\"]"
+        }, {
+            "place": "cmenu",
+            "method": "replace",
+            "selector": ".js-cm-reg-link"
+        }],
+        "wiki_all_*": [{
+            "place": "pfftop",
+            "method": "replace",
+            "selector": "a#exp-cm-banner-cta"
+        }, {
+            "place": "pff",
+            "method": "replace",
+            "selector": ".js-cta-banner-link[href*=\"cpm.lesta.ru\"]"
+        }, {
+            "place": "cta",
+            "method": "replace",
+            "selector": ".js-main-banner-link[href*=\"cpm.lesta.ru\"]"
+        }, {
+            "place": "cmenu",
+            "method": "replace",
+            "selector": ".js-cm-reg-link"
+        }]
+    }
+});
